@@ -41,10 +41,15 @@ Re-try to install webconsole
     ubuntu@free5gc:~/free5gc$ make webconsole
 
 
+## UERANSIM
+https://github.com/aligungr/UERANSIM
+
 ## VMware Workstation Player
 https://www.vmware.com/jp/products/workstation-player.html
 
 ### Tips
+<img width="462" alt="image" src="https://github.com/khys/wiki/assets/25548667/68057663-0a19-4fbd-bd11-b634dace82f5">
+
 ### Links
 * https://qiita.com/flets708/items/1aa6ffe578d7a93a7e7f
 * https://qiita.com/sakai00kou/items/995bc2b4f4a0f531f49c
