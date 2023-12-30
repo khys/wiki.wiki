@@ -65,3 +65,6 @@ https://linux.die.net/man/8/iptables
 
 ## References
 * https://qiita.com/wzm/items/bbbf9c9e17eb61600a9c
+* https://www.lteprotocol.com/2020/02/5g-protocol-stack.html
+* https://www.sharetechnote.com/html/5G/5G_NGAP.html
+* https://www.sharetechnote.com/html/5G/5G_NetworkArchitecture_N1.html
